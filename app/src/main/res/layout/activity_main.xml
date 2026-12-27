@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <WebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:overScrollMode="never"
+        android:scrollbars="none" />
+
+    <!-- Native Splash Screen Overlay (100% Pure AMOLED #000000, zero glow) -->
+    <FrameLayout
+        android:id="@+id/splash_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:clickable="true"
+        android:focusable="true">
+
+        <!-- Center: Official transparent electric-blue gallery logo (100dp) on pure AMOLED black -->
+        <FrameLayout
+            android:id="@+id/splash_logo_card"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:alpha="1"
+            android:background="@android:color/transparent">
+
+            <ImageView
+                android:id="@+id/splash_app_logo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/app_name"
+                android:scaleType="fitCenter"
+                android:src="@drawable/jaidi_gallery_splash_logo" />
+        </FrameLayout>
+
+        <!-- Bottom Center: Exact JL JAIDI LABS logo neatly positioned -->
+        <ImageView
+            android:id="@+id/splash_company_logo"
+            android:layout_width="96dp"
+            android:layout_height="128dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="40dp"
+            android:adjustViewBounds="true"
+            android:alpha="1"
+            android:contentDescription="JAIDI LABS"
+            android:scaleType="fitCenter"
+            android:src="@drawable/jaidi_labs_logo" />
+
+    </FrameLayout>
+
+</FrameLayout>
